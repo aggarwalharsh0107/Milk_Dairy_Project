@@ -60,5 +60,6 @@ export function SettingsPage() {
   return <><PageHeading title="Settings" subtitle="Workspace preferences · Demo mode"/>
     <Panel title="Language" subtitle="Choose the display language for supported screens."><LanguageToggle/></Panel>
     <Panel title="Workspace information"><div className="balance-row"><span>Business</span><strong>DairyFlow demo dairy</strong></div>
-      <div className="balance-row"><span>Currency</span><strong>INR · ₹</strong></div><div className="balance-row"><span>Data storage</span><strong>Session only</strong></div></Panel></>
+      <div className="balance-row"><span>Currency</span><strong>INR · ₹</strong></div><div className="balance-row"><span>Data storage</span><strong>Local PostgreSQL database</strong></div></Panel></>
 }
+

@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:all": "node scripts/dev-all.js",
     "build": "vite build",
     "test": "node --test",
     "preview": "vite preview"
